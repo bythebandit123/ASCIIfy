@@ -1,8 +1,6 @@
-# ASCIIfy 🎨➡️🔡
+# ASCIIfy 
 
 Turn any image into ASCII art — right from your terminal.
-
-![ASCIIfy demo](static/shrek.jpg) <!-- optional: replace with actual ASCII screenshot later -->
 
 ## 💡 What It Does
 
